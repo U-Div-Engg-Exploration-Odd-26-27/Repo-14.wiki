@@ -1,4 +1,4 @@
-<img width="544" height="526" alt="Screenshot 2026-10-04 211739" src="https://github.com/user-attachments/assets/e2b09006-55f7-450f-b61a-8903fa10f2a1" />
+<img width="545" height="527" alt="Screenshot 2026-10-04 211739" src="https://github.com/user-attachments/assets/e2b09006-55f7-450f-b61a-8903fa10f2a1" />
 
 
 ### 🦈 Airthereal Revive Composter
