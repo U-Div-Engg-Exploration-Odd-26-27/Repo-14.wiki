@@ -2,6 +2,7 @@
 
 ### ♻️ Food 
 <img width="400" height="500" alt="Screenshot 2026-10-05 063714" src="https://github.com/user-attachments/assets/4c0c0d6c-b421-43c4-89e6-37e57fb5a364" />
+
 Cycler Eco 3
 
 **Price:** ₹38,000 - ₹47,672 *(Global Import / Amazon.in)*
