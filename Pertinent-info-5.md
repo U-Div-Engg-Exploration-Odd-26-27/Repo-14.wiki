@@ -23,7 +23,7 @@
 #### ✨ Key Features
 * 🔄 **Auto-Cleaning Cycle:** Effortless maintenance—just add water to the bucket and press the self-clean button to let the machine do the work.
 * 💨 **Odor Control:** Built-in activated carbon filter slashes unpleasant food waste odors by up to 80%, keeping your kitchen smelling fresh.
-* 🌿 **Nutrient-Rich Output:** Dries and grinds kitchen food scraps into dehydrated, manageable pre-compost/mulch for your outdoor plants and gardens.
+* 🌿 **Nutrient-Rich Output:** Dries and grinds kitchen food scraps into dehydrated, manageable pre-compost for your outdoor plants and gardens.
 * ⚡ **Energy Efficient:** Features an automatic shut-off function once the cooling cycle is complete to save electricity.
 * 🤫 **Whisper Quiet:** Operates below 45 decibels, meaning you can comfortably run it overnight without disturbances.
 
