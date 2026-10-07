@@ -10,7 +10,7 @@
 ---
 
 #### 📋 Quick Specs
-* **Capacity:** 5 Liters (Double the size of previous models)
+* **Capacity:** 5 Liters
 * **Cycle Time:** 4 to 9 hours (Auto-sensing)
 * **Energy Efficiency:** ~1.5 kWh per cycle
 * **Warranty:** 2-Year Full Warranty 
