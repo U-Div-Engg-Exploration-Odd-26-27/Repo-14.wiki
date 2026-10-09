@@ -352,3 +352,5 @@ Cycler Eco 3
 * **Auto-Cleaning Mode:** One-touch self-cleaning cycle with dishwasher-safe bucket.
 * **Rapid Processing:** Converts kitchen waste to organic dry fertilizer in 3 to 6 hours.
 * **Smart Monitoring:** Intelligent LED display showing progress and mode selection.
+
+---
