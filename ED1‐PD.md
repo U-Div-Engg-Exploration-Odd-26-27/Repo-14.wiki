@@ -48,4 +48,4 @@
 
 ## 3. Need Statement
 
-> "Make a machine that can be used in households, that can reduce the size of the organic waste, mix the organic waste, store the compost material, control the temperature and moisture level, measure the volume of organic waste, control the unpleasant odour and is also user friendly. The machine size should be under 3\*2\*1ft, and it will cost under Rs.4000."
+> "Make a machine that can be used in households, that can reduce the size of the organic waste, mix the organic waste, store the compost material, control the temperature and moisture level, measure the volume of organic waste, control the unpleasant odour and is also user friendly. The machine size should be under 60*50*30cm, and it will cost under Rs.4000."
