@@ -24,7 +24,7 @@
 
 ## Activity 2: Function Tree
 
-<img width="2720" height="680" alt="household_compost_machine_function_tree" src="https://github.com/user-attachments/assets/8802dac2-5398-4104-9104-36dd5f6e0443" />
+<img width="2720" height="816" alt="Functional Tree" src="https://github.com/user-attachments/assets/0708aa52-6f6a-4ca4-a03e-72fc5e8f25aa" />
 
 ## Activity - 3 : Morphological Chart
 
