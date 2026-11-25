@@ -58,3 +58,7 @@
 | | Portability | - | Although wheels are provided, the machine is relatively large and bulky, making movement and transportation difficult. |
 | | Use of Standard | + | It can follow applicable safety, electrical and material standards during fabrication. |
 | | Cost | + | Simple construction and commonly available materials may help reduce manufacturing costs. |
+
+## Task 1: Flow Chart
+
+<img width="475" height="1600" alt="WhatsApp Image 2026-11-25 at 2 56 11 PM" src="https://github.com/user-attachments/assets/c9dc2b94-41c7-4be5-8755-86c86a97392d" />
