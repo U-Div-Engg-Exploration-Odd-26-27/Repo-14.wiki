@@ -29,7 +29,7 @@ It is used to support and securely mount the DC Motor to the Main body of the co
 PANEL -
 It is used to Cover and Protect the internal Components of the household Composter.
 <img width="1511" height="732" alt="Screenshot 2026-12-24 162658" src="https://github.com/user-attachments/assets/e5fbd6e5-c9ed-46f1-a400-0b9e68178ad0" />
-SHREDDER SHAFT -
+SHREDDER SHAFTS-
 It is used to hold and rotate the cutting blades to cut Organic Waste into Smaller pieces.
 <img width="1468" height="755" alt="Screenshot 2026-12-24 161918" src="https://github.com/user-attachments/assets/6fffd246-4d90-4480-96c6-31202c58bc40" />
 <img width="1468" height="767" alt="Screenshot 2026-12-24 161938" src="https://github.com/user-attachments/assets/61bdbd36-65e8-466a-b2fc-9ce1c555ebfa" />
@@ -39,7 +39,7 @@ It is used to support and hold the shredding mechanism in position during the cu
 GEAR -
 It is used to transmit rotational motion and adjust the speed and torque of the motor to operate the shredding or mixing mechanism.
 <img width="1447" height="713" alt="Screenshot 2026-12-24 162004" src="https://github.com/user-attachments/assets/83184e57-492a-4944-9db4-6e7040f225d9" />
-SHREDDER SHELLS -
+SHREDDER SHELL-
 It is used to enclose and protect the shredding mechanism during the cutting of organic waste.
 <img width="1492" height="727" alt="Screenshot 2026-12-24 161842" src="https://github.com/user-attachments/assets/6807118e-c20c-4189-b2c2-9ca004e34ea9" />
 SHREDDER ASSEMBLY -
