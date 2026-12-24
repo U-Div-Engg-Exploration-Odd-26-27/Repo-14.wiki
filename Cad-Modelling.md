@@ -39,7 +39,7 @@ It is used to support and hold the shredding mechanism in position during the cu
 GEAR -
 It is used to transmit rotational motion and adjust the speed and torque of the motor to operate the shredding or mixing mechanism.
 <img width="1447" height="713" alt="Screenshot 2026-12-24 162004" src="https://github.com/user-attachments/assets/83184e57-492a-4944-9db4-6e7040f225d9" />
-SHREDDER SHELL -
+SHREDDER SHELLS -
 It is used to enclose and protect the shredding mechanism during the cutting of organic waste.
 <img width="1492" height="727" alt="Screenshot 2026-12-24 161842" src="https://github.com/user-attachments/assets/6807118e-c20c-4189-b2c2-9ca004e34ea9" />
 SHREDDER ASSEMBLY -
