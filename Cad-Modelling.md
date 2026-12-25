@@ -1,9 +1,3 @@
-Done by - Sudhanshu 
-
-
-
-
-
 DRUM LOCKING PLATE- 
 The drum locking plate is used to securely hold the composting drum in position and prevent unwanted movement during operation.
 <img width="960" height="486" alt="Screenshot 2026-12-24 162628" src="https://github.com/user-attachments/assets/e421a1a9-faf8-45c3-a663-d5868b56c875" />
